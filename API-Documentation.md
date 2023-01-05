@@ -1,6 +1,3 @@
-# API Documentation
-Here you will find classes you can find in the DSE source code.
-
 # SGUIMenuItems Class (Formats.cs)
 
 This is the menu item class used in the gamemenu.res file, aka the one you see that says "text": "my text" etc.
